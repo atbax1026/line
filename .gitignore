@@ -1,0 +1,24 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP / Composer
+/vendor/
+
+# Env & Secrets
+.env
+*.key
+*.pem
+
+# Logs / Cache / Temp
+*.log
+cache/
+storage/
+tmp/
+runtime/
+
+# Node / build（使っていれば）
+/node_modules/
+/dist/
